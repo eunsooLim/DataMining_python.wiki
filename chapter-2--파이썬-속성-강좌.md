@@ -1,5 +1,4 @@
 # 2장의 개념
-# 2장의 개념
 파이썬의 기본적인 부분들 짚고 넘어가기 
 # Python Tip
  * 파이썬 2.7 에서는 정수나눗셈을 기본으로 사용하기 때문에 소숫점을 표현하고 싶을 때에는 from __future__ import division 을 넣어주어야 한다. 
@@ -16,4 +15,3 @@
          y=sorted(word_counts.items(),key=lambda(word,count):count,reverse=True)
          
  
-# Python Tip
