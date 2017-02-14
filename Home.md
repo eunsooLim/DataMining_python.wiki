@@ -1,6 +1,6 @@
 Welcome to the DataMining_python wiki!
 
-# 각 장의 개념과 python tip 등에 대한 정리
+각 장의 개념과 python tip 등에 대한 정리
 
 # 밑바닥부터 시작하는 데이터 과학 
 ##목차
