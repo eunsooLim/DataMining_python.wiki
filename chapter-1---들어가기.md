@@ -15,7 +15,7 @@ from collections import Counter
 ###  dic={'aa':[1,2,1,1,4],"bb":[2,1,1,1,1,6,6,6,32]}
 ###  print Counter(dic['aa'])
 ###  >> Counter({1: 3, 2: 1, 4: 1})
-* 4. 축약함수 (Lambda)
+* * 4. 축약함수 (Lambda)
 ### * lambda 인자 : 표현식
 ### (lambda x,y: x + y)(10, 20)
 ### >>>30
