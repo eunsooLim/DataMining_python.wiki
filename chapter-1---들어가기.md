@@ -42,8 +42,9 @@
         `:정렬할 key,reverse=True(내림차순,(오름차순은 False)`
  * defaultdict()
     
-        dictionary 에 기본값을 정의하고 키값이 없더라도 에러를 출력하지않고 기본값을 출력
-        dict.set_default를 사용하는것보다 빠른것이 장점
+        * dictionary 에 기본값을 정의하고 키값이 없더라도 에러를 출력하지않고 기본값을 출력
+        *dict.set_default를 사용하는것보다 빠른것이 장점
+        
         from collections import defaultdict 
         d = defaultdict(object(list,,,등) # Default dictionary를 생성
         d = defaultdict(lambda: 0) # Default 값을 0으로 설정
