@@ -17,7 +17,8 @@
         # length_includes_head :화살표머리가 길이에 포함되는지 안되는지
         # width:화살표 몸통의 두께
         # head_width:화살표 머리의 크기
-        plt.annotate("v", v, xytext=[v[0] + 0.1, v[1]]) #라벨링하기,라벨 위치 xytext로 미세조정하기
+        plt.annotate("v", v, xytext=[v[0] + 0.1, v[1]]) 
+        #라벨링하기,라벨 위치 xytext로 미세조정하기
         plt.arrow(0, 0, w[0], w[1],width=0.002, head_width=.1, length_includes_head=True)
         plt.annotate("w", w, xytext=[w[0] - 0.1, w[1]])
         plt.arrow(0, 0, vonw[0], vonw[1], length_includes_head=True)
@@ -30,5 +31,6 @@
         plt.scatter(*zip(v, w, o), marker='.')
         plt.axis('equal')
         plt.show()
+        ![image](https://cloud.githubusercontent.com/assets/16898385/23012823/63f05fc2-f46b-11e6-8729-ff8c5789fa60.png)
      **plt.arrow(시작점 x,y,끝점x,y,,,)**
      
