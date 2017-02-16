@@ -32,4 +32,4 @@
         plt.axis('equal')
         plt.show()
      **plt.arrow(시작점 x,y,끝점x,y,,,)**
-     ![](![image](https://cloud.githubusercontent.com/assets/16898385/23012823/63f05fc2-f46b-11e6-8729-ff8c5789fa60.png))
+![](![image](https://cloud.githubusercontent.com/assets/16898385/23012823/63f05fc2-f46b-11e6-8729-ff8c5789fa60.png))
