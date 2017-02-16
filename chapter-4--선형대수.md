@@ -1,4 +1,4 @@
-![](![](![image](https://cloud.githubusercontent.com/assets/16898385/23012823/63f05fc2-f46b-11e6-8729-ff8c5789fa60.png))) # 4장의 개념
+# 4장의 개념
 선형 대수는 벡터공간을 다루는 수학의 한 분야로서 데이터 과학 기술과 개념을 뒷받침해 주는 분야
 
 행렬에 대한 간략한 설명 
@@ -32,4 +32,4 @@
         plt.axis('equal')
         plt.show()
      **plt.arrow(시작점 x,y,끝점x,y,,,)**
-![](![image](https://cloud.githubusercontent.com/assets/16898385/23012823/63f05fc2-f46b-11e6-8729-ff8c5789fa60.png))
+https://cloud.githubusercontent.com/assets/16898385/23012823/63f05fc2-f46b-11e6-8729-ff8c5789fa60.png
