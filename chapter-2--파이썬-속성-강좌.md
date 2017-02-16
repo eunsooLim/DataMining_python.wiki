@@ -14,4 +14,9 @@
          예:x=sorted([-3,-11,-5,-1],key=abs,reverse=True) >> 결과 : -11,-5,-3,-1
          y=sorted(word_counts.items(),key=lambda(word,count):count,reverse=True)
          
- 
+ * random 모듈 이용
+        
+        random.random() # 0과 1 사이의 난수발생
+        random.randrange(3,6) #3~6 사이의 난수 발생
+        random.shuffle(list) #리스트에서 임의의 항목 선택
+        random.sample(list) #리스트에서 중복이 허용되지 않는 임의의 표본 생성
