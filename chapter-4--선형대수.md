@@ -31,6 +31,5 @@
         plt.scatter(*zip(v, w, o), marker='.')
         plt.axis('equal')
         plt.show()
-        ![image](https://cloud.githubusercontent.com/assets/16898385/23012823/63f05fc2-f46b-11e6-8729-ff8c5789fa60.png)
      **plt.arrow(시작점 x,y,끝점x,y,,,)**
-     
+     ![](![image](https://cloud.githubusercontent.com/assets/16898385/23012823/63f05fc2-f46b-11e6-8729-ff8c5789fa60.png))
